@@ -1,0 +1,482 @@
+[
+  {
+    "id": "juv_wild_small",
+    "name": "野鳥の若鳥（小鳥系）",
+    "stage": "juvenile",
+    "group": "wild_small",
+    "silhouette": "small",
+    "malePalette": {
+      "body": "#a88b73",
+      "belly": "#efe7dd",
+      "wing": "#7d634e",
+      "head": "#947861",
+      "beak": "#d97706",
+      "accent": "#f59e0b"
+    },
+    "femalePalette": {
+      "body": "#b39982",
+      "belly": "#f3ece3",
+      "wing": "#8a705b",
+      "head": "#9e856f",
+      "beak": "#d97706",
+      "accent": "#fbbf24"
+    },
+    "description": "外の世界が大好きな元気な若鳥。虫や木の実をよく食べる。"
+  },
+  {
+    "id": "juv_wild_water",
+    "name": "野鳥の若鳥（水辺・猛禽系）",
+    "stage": "juvenile",
+    "group": "wild_water",
+    "silhouette": "water",
+    "malePalette": {
+      "body": "#64748b",
+      "belly": "#e2e8f0",
+      "wing": "#475569",
+      "head": "#475569",
+      "beak": "#f59e0b",
+      "accent": "#38bdf8"
+    },
+    "femalePalette": {
+      "body": "#78716c",
+      "belly": "#e7e5e4",
+      "wing": "#57534e",
+      "head": "#57534e",
+      "beak": "#d97706",
+      "accent": "#7dd3fc"
+    },
+    "description": "凛々しい目つきの若鳥。水辺や夜の空に興味津々。"
+  },
+  {
+    "id": "juv_pet_parrot",
+    "name": "飼い鳥の若鳥（インコ系）",
+    "stage": "juvenile",
+    "group": "pet_parrot",
+    "silhouette": "parrot",
+    "malePalette": {
+      "body": "#86efac",
+      "belly": "#dcfce7",
+      "wing": "#4ade80",
+      "head": "#fef08a",
+      "beak": "#fbbf24",
+      "accent": "#f472b6"
+    },
+    "femalePalette": {
+      "body": "#a7f3d0",
+      "belly": "#ecfdf5",
+      "wing": "#6ee7b7",
+      "head": "#fef9c3",
+      "beak": "#fcd34d",
+      "accent": "#f9a8d4"
+    },
+    "description": "音楽に合わせて体を揺らすのが大好きな、人なつっこい若鳥。"
+  },
+  {
+    "id": "juv_pet_finch",
+    "name": "飼い鳥の若鳥（フィンチ系）",
+    "stage": "juvenile",
+    "group": "pet_finch",
+    "silhouette": "finch",
+    "malePalette": {
+      "body": "#cbd5e1",
+      "belly": "#f8fafc",
+      "wing": "#94a3b8",
+      "head": "#64748b",
+      "beak": "#f87171",
+      "accent": "#fda4af"
+    },
+    "femalePalette": {
+      "body": "#e2e8f0",
+      "belly": "#ffffff",
+      "wing": "#cbd5e1",
+      "head": "#94a3b8",
+      "beak": "#fca5a5",
+      "accent": "#fecdd3"
+    },
+    "description": "室内で穏やかに過ごすのが好きな、小さな若鳥。"
+  },
+  {
+    "id": "suzume",
+    "name": "スズメ",
+    "stage": "adult",
+    "group": "wild_small",
+    "silhouette": "small",
+    "malePalette": {
+      "body": "#b07d56",
+      "belly": "#f3ece1",
+      "wing": "#784e30",
+      "head": "#6b3e26",
+      "beak": "#292524",
+      "accent": "#1c1917"
+    },
+    "femalePalette": {
+      "body": "#b88a65",
+      "belly": "#f5efe6",
+      "wing": "#875c3e",
+      "head": "#7a4d34",
+      "beak": "#44403c",
+      "accent": "#44403c"
+    },
+    "description": "身近で愛らしい日本の野鳥。バランスよく育つと元気にさえずる。"
+  },
+  {
+    "id": "uguisu",
+    "name": "ウグイス",
+    "stage": "adult",
+    "group": "wild_small",
+    "silhouette": "small",
+    "malePalette": {
+      "body": "#7c8c58",
+      "belly": "#e7ebd8",
+      "wing": "#5a693b",
+      "head": "#6d7d4b",
+      "beak": "#57534e",
+      "accent": "#d9f99d"
+    },
+    "femalePalette": {
+      "body": "#899966",
+      "belly": "#eff2e4",
+      "wing": "#687849",
+      "head": "#7a8a58",
+      "beak": "#78716c",
+      "accent": "#ecfccb"
+    },
+    "description": "自然音やクラシックを好んで育った美声の持ち主。"
+  },
+  {
+    "id": "mejiro",
+    "name": "メジロ",
+    "stage": "adult",
+    "group": "wild_small",
+    "silhouette": "small",
+    "malePalette": {
+      "body": "#65a30d",
+      "belly": "#fef9c3",
+      "wing": "#4d7c0f",
+      "head": "#65a30d",
+      "beak": "#3f3f46",
+      "accent": "#ffffff"
+    },
+    "femalePalette": {
+      "body": "#84cc16",
+      "belly": "#fefce8",
+      "wing": "#65a30d",
+      "head": "#84cc16",
+      "beak": "#52525b",
+      "accent": "#ffffff"
+    },
+    "description": "木の実や果実が大好物。目の周りの白いアイリングが特徴。"
+  },
+  {
+    "id": "shimaenaga",
+    "name": "シマエナガ",
+    "stage": "adult",
+    "group": "wild_small",
+    "silhouette": "small",
+    "malePalette": {
+      "body": "#ffffff",
+      "belly": "#f8fafc",
+      "wing": "#475569",
+      "head": "#ffffff",
+      "beak": "#1e293b",
+      "accent": "#cbd5e1"
+    },
+    "femalePalette": {
+      "body": "#ffffff",
+      "belly": "#fff1f2",
+      "wing": "#64748b",
+      "head": "#ffffff",
+      "beak": "#334155",
+      "accent": "#e2e8f0"
+    },
+    "description": "雪の妖精と呼ばれる真っ白でもふもふの小鳥。愛情たっぷりだと現れる。"
+  },
+  {
+    "id": "kawasemi",
+    "name": "カワセミ",
+    "stage": "adult",
+    "group": "wild_water",
+    "silhouette": "water",
+    "malePalette": {
+      "body": "#0284c7",
+      "belly": "#f97316",
+      "wing": "#0369a1",
+      "head": "#0284c7",
+      "beak": "#18181b",
+      "accent": "#38bdf8"
+    },
+    "femalePalette": {
+      "body": "#0284c7",
+      "belly": "#fb923c",
+      "wing": "#0369a1",
+      "head": "#0284c7",
+      "beak": "#ea580c",
+      "accent": "#38bdf8"
+    },
+    "description": "清流の宝石。魚を好み、清潔な環境で育つ。メスは下くちばしが赤橙色。"
+  },
+  {
+    "id": "magamo",
+    "name": "マガモ",
+    "stage": "adult",
+    "group": "wild_water",
+    "silhouette": "water",
+    "malePalette": {
+      "body": "#94a3b8",
+      "belly": "#cbd5e1",
+      "wing": "#64748b",
+      "head": "#15803d",
+      "beak": "#facc15",
+      "accent": "#ffffff"
+    },
+    "femalePalette": {
+      "body": "#a18061",
+      "belly": "#d6c0a9",
+      "wing": "#785a3d",
+      "head": "#8c6d4f",
+      "beak": "#d97706",
+      "accent": "#fde68a"
+    },
+    "description": "水辺の定番。オスは光沢のある緑色の頭、メスは穏やかな褐色と雌雄差が大きい。"
+  },
+  {
+    "id": "ezofukurou",
+    "name": "エゾフクロウ",
+    "stage": "adult",
+    "group": "wild_water",
+    "silhouette": "raptor",
+    "malePalette": {
+      "body": "#d6d3d1",
+      "belly": "#f5f5f4",
+      "wing": "#a8a29e",
+      "head": "#e7e5e4",
+      "beak": "#eab308",
+      "accent": "#78716c"
+    },
+    "femalePalette": {
+      "body": "#e7e5e4",
+      "belly": "#fafaf9",
+      "wing": "#a8a29e",
+      "head": "#f5f5f4",
+      "beak": "#facc15",
+      "accent": "#57534e"
+    },
+    "description": "夜間のお世話が多いと育つ森の賢者。静かにこちらを見つめる。"
+  },
+  {
+    "id": "oowashi",
+    "name": "オオワシ",
+    "stage": "adult",
+    "group": "wild_water",
+    "silhouette": "raptor",
+    "malePalette": {
+      "body": "#1e293b",
+      "belly": "#0f172a",
+      "wing": "#ffffff",
+      "head": "#1e293b",
+      "beak": "#facc15",
+      "accent": "#f8fafc"
+    },
+    "femalePalette": {
+      "body": "#0f172a",
+      "belly": "#1e293b",
+      "wing": "#f8fafc",
+      "head": "#0f172a",
+      "beak": "#eab308",
+      "accent": "#ffffff"
+    },
+    "description": "野性味MAXで魚を食べて育つ大空の王者。力強い黄色いくちばしが自慢。"
+  },
+  {
+    "id": "sekisei_inko",
+    "name": "セキセイインコ",
+    "stage": "adult",
+    "group": "pet_parrot",
+    "silhouette": "parrot",
+    "malePalette": {
+      "body": "#22c55e",
+      "belly": "#4ade80",
+      "wing": "#15803d",
+      "head": "#facc15",
+      "beak": "#3b82f6",
+      "accent": "#1e293b"
+    },
+    "femalePalette": {
+      "body": "#22c55e",
+      "belly": "#4ade80",
+      "wing": "#15803d",
+      "head": "#fef08a",
+      "beak": "#d6b49c",
+      "accent": "#1e293b"
+    },
+    "description": "陽気でおしゃべり好きな飼い鳥。オスは鼻（ろう膜）が青く、メスは薄茶色。"
+  },
+  {
+    "id": "okame_inko",
+    "name": "オカメインコ",
+    "stage": "adult",
+    "group": "pet_parrot",
+    "silhouette": "parrot",
+    "malePalette": {
+      "body": "#94a3b8",
+      "belly": "#cbd5e1",
+      "wing": "#64748b",
+      "head": "#fde047",
+      "beak": "#e2e8f0",
+      "accent": "#ef4444"
+    },
+    "femalePalette": {
+      "body": "#94a3b8",
+      "belly": "#cbd5e1",
+      "wing": "#64748b",
+      "head": "#fef08a",
+      "beak": "#e2e8f0",
+      "accent": "#fca5a5"
+    },
+    "description": "ジャズやクラシックが好きな冠羽のあるインコ。赤いチークがチャームポイント。"
+  },
+  {
+    "id": "kibatan",
+    "name": "キバタン",
+    "stage": "adult",
+    "group": "pet_parrot",
+    "silhouette": "parrot",
+    "malePalette": {
+      "body": "#ffffff",
+      "belly": "#f8fafc",
+      "wing": "#f1f5f9",
+      "head": "#ffffff",
+      "beak": "#334155",
+      "accent": "#facc15"
+    },
+    "femalePalette": {
+      "body": "#ffffff",
+      "belly": "#f8fafc",
+      "wing": "#e2e8f0",
+      "head": "#ffffff",
+      "beak": "#475569",
+      "accent": "#fde047"
+    },
+    "description": "ロックを聴かせるとテンションMAXでヘッドバンギングする大型オウム。"
+  },
+  {
+    "id": "kozakura_inko",
+    "name": "コザクラインコ",
+    "stage": "adult",
+    "group": "pet_parrot",
+    "silhouette": "parrot",
+    "malePalette": {
+      "body": "#16a34a",
+      "belly": "#86efac",
+      "wing": "#15803d",
+      "head": "#f43f5e",
+      "beak": "#fde68a",
+      "accent": "#fb7185"
+    },
+    "femalePalette": {
+      "body": "#22c55e",
+      "belly": "#bbf7d0",
+      "wing": "#16a34a",
+      "head": "#fb7185",
+      "beak": "#fef08a",
+      "accent": "#fda4af"
+    },
+    "description": "ラブバードと呼ばれる甘えん坊。なでる回数となつき度が高いと育つ。"
+  },
+  {
+    "id": "buncho",
+    "name": "桜文鳥",
+    "stage": "adult",
+    "group": "pet_finch",
+    "silhouette": "finch",
+    "malePalette": {
+      "body": "#94a3b8",
+      "belly": "#f1f5f9",
+      "wing": "#64748b",
+      "head": "#1e293b",
+      "beak": "#ef4444",
+      "accent": "#ffffff"
+    },
+    "femalePalette": {
+      "body": "#cbd5e1",
+      "belly": "#f8fafc",
+      "wing": "#94a3b8",
+      "head": "#334155",
+      "beak": "#f87171",
+      "accent": "#ffffff"
+    },
+    "description": "手乗りの定番。室内放鳥となつき度が高いと、つやつやの桜文鳥になる。"
+  },
+  {
+    "id": "jushimatsu",
+    "name": "十姉妹",
+    "stage": "adult",
+    "group": "pet_finch",
+    "silhouette": "finch",
+    "malePalette": {
+      "body": "#a16207",
+      "belly": "#fefce8",
+      "wing": "#713f12",
+      "head": "#713f12",
+      "beak": "#64748b",
+      "accent": "#fef3c7"
+    },
+    "femalePalette": {
+      "body": "#b45309",
+      "belly": "#fffbeb",
+      "wing": "#78350f",
+      "head": "#78350f",
+      "beak": "#94a3b8",
+      "accent": "#fef3c7"
+    },
+    "description": "穏やかで優しい性格の小鳥。シード中心の落ち着いたお世話で育つ。"
+  },
+  {
+    "id": "kinkacho",
+    "name": "キンカチョウ",
+    "stage": "adult",
+    "group": "pet_finch",
+    "silhouette": "finch",
+    "malePalette": {
+      "body": "#94a3b8",
+      "belly": "#f8fafc",
+      "wing": "#64748b",
+      "head": "#94a3b8",
+      "beak": "#ef4444",
+      "accent": "#f97316"
+    },
+    "femalePalette": {
+      "body": "#cbd5e1",
+      "belly": "#f8fafc",
+      "wing": "#94a3b8",
+      "head": "#cbd5e1",
+      "beak": "#fb923c",
+      "accent": "#e2e8f0"
+    },
+    "description": "ジャズとシードが好き。オスにだけオレンジのほっぺ模様が出る。"
+  },
+  {
+    "id": "kanaria",
+    "name": "カナリア",
+    "stage": "adult",
+    "group": "pet_finch",
+    "silhouette": "finch",
+    "malePalette": {
+      "body": "#facc15",
+      "belly": "#fef08a",
+      "wing": "#eab308",
+      "head": "#facc15",
+      "beak": "#fdba74",
+      "accent": "#fef9c3"
+    },
+    "femalePalette": {
+      "body": "#fde047",
+      "belly": "#fef9c3",
+      "wing": "#facc15",
+      "head": "#fde047",
+      "beak": "#fed7aa",
+      "accent": "#ffffff"
+    },
+    "description": "クラシック音楽を聴いて育った鮮やかな黄色い歌姫。"
+  }
+]
